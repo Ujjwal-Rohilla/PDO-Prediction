@@ -29,5 +29,8 @@ PDO Data (1900 - 2000) from:
 2. Download the main script `PDOPrediction.py` and the data file `PDO_data.py`
 3. Run `PDOPRediction.py`
 
-### Notes:
+# Images
+<img width="1115" height="628" alt="image" src="https://github.com/user-attachments/assets/6edffb62-9683-4648-9d77-3309249530b2" />
+
+### Notes
 I made this for a small school project
